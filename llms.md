@@ -1,4 +1,4 @@
-Google Gemini 2.5 Flash Lite
+Overzicht Gebruikte LLM's
 ============================
 Dit overzicht is een integraal onderdeel van de Algemene Voorwaarden en de Verwerkersovereenkomst. Het verschaft Klant inzicht in de externe AI-modellen die wij gebruiken voor de levering van de diensten.
 
